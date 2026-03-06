@@ -1,0 +1,30 @@
+{
+    "missions": [
+        {
+            "id": "M01",
+            "name": "NEURAL LINK ALPHA",
+            "desc": "Integration of biometric neural interfaces with autonomous robotic systems.",
+            "status": "OPERATIONAL",
+            "efficiency": "98.4%"
+        },
+        {
+            "id": "M02",
+            "name": "QUANTUM RELAY",
+            "desc": "Developing sub-atomic communication protocols for interstellar data transfer.",
+            "status": "DEVELOPMENT",
+            "efficiency": "TBD"
+        },
+        {
+            "id": "M03",
+            "name": "AETHER ENGINE",
+            "desc": "The next generation of high-thrust plasma propulsion for deep space exploration.",
+            "status": "TESTING",
+            "efficiency": "104.2%"
+        }
+    ],
+    "global_stats": {
+        "active_nodes": 14209,
+        "processing_power": "14.2 EXAFLOPS",
+        "system_status": "NOMINAL"
+    }
+}
